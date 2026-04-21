@@ -1,0 +1,46 @@
+{
+  "name": "secret-boundary",
+  "version": "0.1.0",
+  "description": "Deterministically decide whether one outbound webhook payload crosses a configured secret boundary before execution.",
+  "type": "module",
+  "bin": {
+    "secret-boundary": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/selfradiance/SecretBoundary.git"
+  },
+  "keywords": [
+    "cli",
+    "policy",
+    "secrets",
+    "typescript",
+    "webhook"
+  ],
+  "license": "ISC",
+  "engines": {
+    "node": ">=20"
+  },
+  "bugs": {
+    "url": "https://github.com/selfradiance/SecretBoundary/issues"
+  },
+  "homepage": "https://github.com/selfradiance/SecretBoundary#readme",
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.5"
+  },
+  "dependencies": {
+    "zod": "^4.1.12"
+  }
+}

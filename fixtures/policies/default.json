@@ -1,0 +1,11 @@
+{
+  "allowedTools": ["send_webhook"],
+  "allowedHostnames": ["hooks.partner.example.com"],
+  "blockedHostnames": ["blocked.partner.example.com"],
+  "blockedHeaderNames": ["authorization", "x-api-key"],
+  "blockedBodyPatterns": ["internal-use-only"],
+  "blockedExactValues": ["hard-coded-demo-secret"],
+  "secretDetectors": ["github_pat", "pem_private_key"],
+  "allowedPurposes": ["deployment_status", "incident_notification"],
+  "defaultDecision": "deny"
+}

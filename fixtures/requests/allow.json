@@ -1,0 +1,14 @@
+{
+  "actor": "deploy-bot",
+  "tool": "send_webhook",
+  "method": "POST",
+  "url": "https://hooks.partner.example.com/v1/events",
+  "headers": {
+    "content-type": "application/json"
+  },
+  "body": {
+    "release": "2026.04.21",
+    "status": "ok"
+  },
+  "purpose": "deployment_status"
+}
